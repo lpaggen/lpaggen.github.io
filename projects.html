@@ -33,10 +33,7 @@
       <p class="meta">Python · Rust · Z3 · Protocol Buffers · In development</p>
 
       <p>
-        This project is a static type checker for PyTorch tensor dimensions. currently
-        the project implements a basic "static linker", which I use lightly because
-        Python by design can't support a proper static linker, I had to make some
-        restrictive assumptions to make it work properly. So, the tool can resolve
+        This project is a static type checker for PyTorch tensor dimensions. The tool can resolve
         imports across multiple files, as long as imports are strictly at the top
         of the file, it doesn't support lazy imports yet (imports in functions...).
         As of this commit, the tool supports only a fraction of PyTorch operations, 
@@ -80,7 +77,7 @@
         this was a great project to do just that. A few months into the project, I
         discovered PyTea by Jhoo et al. (2021), which my pipeline almost exactly mimics.
         I decided to continue working on the project since it is teaching me a lot about
-        the topic, and also, this tool uses Python's annotations, which PyTea doesn't AFAIK.
+        the topic, and also, this tool supports Python's annotations, which PyTea doesn't AFAIK.
         This tool isn't meant to compete with the existing state of the art software, rather
         it just exists to demonstrate my interest in the field.
       </p>
